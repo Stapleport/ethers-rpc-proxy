@@ -10,9 +10,9 @@ id: frontend.rpc-proxy
 
 **[English](#english) | [中文](#中文)**
 
-A read-only multi-chain EVM proxy running on Cloudflare Workers free tier: unified RPC access, ABI-decoded contract reads, and a built-in address book.
+A read-only multi-chain EVM proxy compatible with Cloudflare Workers: unified RPC access, ABI-decoded contract reads, and a built-in address book.
 
-It never broadcasts transactions and never touches private keys — signing and broadcasting always happen in the client-side wallet. It is a specialized read gateway that makes "web2 frontend reads blockchain directly" fast, free, and safe.
+The proxy does not sign or broadcast transactions. Read requests require no private key.
 
 ![Demo: pnpm install → wrangler deploy → query USDC balance](docs/demo.gif)
 
@@ -20,7 +20,7 @@ It never broadcasts transactions and never touches private keys — signing and 
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Stapleport/ethers-rpc-proxy)
 
-**One click, zero config.** The button connects this repo to your Cloudflare account, builds and deploys it as a Worker on the free tier, and gives you your own `*.workers.dev` URL. No environment variables or secrets needed — everything works out of the box.
+**One click, zero config.** The button connects this repo to your Cloudflare account, builds and deploys it as a Worker, and gives you your own `*.workers.dev` URL. No environment variables or secrets needed — everything works out of the box.
 
 ---
 
@@ -35,7 +35,6 @@ It never broadcasts transactions and never touches private keys — signing and 
 - **ABI-decoded contract reads** — 10 built-in ABIs (ERC20/721/1155/4626, ownable, Multicall3, UniswapV2 trio, and the project's `Imputations`). Results are decoded; BigInts are serialized to strings.
 - **Address book** — call well-known contracts by name (`usdc`, `weth`, `multicall3`); the per-chain address is resolved automatically.
 - **CORS open** — browser frontends can call it directly.
-- **Zero cost** — runs comfortably within the Cloudflare Workers free tier (100k req/day).
 
 ### Quick Start
 
@@ -220,9 +219,9 @@ To add a standard contract (e.g. ERC721A), drop `erc721a.json` into `scripts/sta
 
 **ENS silent-resolution pitfall** — the contract-read surface accepts ENS names as `target`, so a non-`0x` string (typo, symbol, unprefixed address) is silently treated as an ENS name: resolution burns subrequests, returns empty data, and downstream decoding throws `BUFFER_OVERRUN`. Callers invoking `handleContractCall` directly (scripts/tests) must pass a `0x` address — ENS-by-name is for the public HTTP surface only (`rpcHandler.js` hard-rejects non-`0x` there).
 
-### Free-tier Notes
+### Deployment limits
 
-- Workers free tier: 100k req/day, 10ms CPU and 50 subrequests per request — plenty for read-heavy scenarios.
+- Check request, CPU and subrequest limits for your plan before deployment.
 - The service is method-whitelisted (read-only); as a public endpoint it will attract scanners, so add a Cloudflare WAF rate-limit rule (e.g. 100 req/min per IP).
 - Occasional rate limiting on upstream public nodes is normal; failover handles it.
 
@@ -232,7 +231,7 @@ To add a standard contract (e.g. ERC721A), drop `erc721a.json` into `scripts/sta
 
 ## 中文
 
-部署在 Cloudflare Workers 免费版上的只读多链 EVM 中转服务：统一 RPC 接口 + 按 ABI 解码的合约读调用 + 常用合约地址簿。
+兼容 Cloudflare Workers 的只读多链 EVM 中转服务：统一 RPC 接口 + 按 ABI 解码的合约读调用 + 常用合约地址簿。
 
 ![演示：pnpm install → wrangler deploy → 查询 USDC 余额](docs/demo.gif)
 
@@ -240,7 +239,7 @@ To add a standard contract (e.g. ERC721A), drop `erc721a.json` into `scripts/sta
 
 [![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/Stapleport/ethers-rpc-proxy)
 
-**一键部署，零配置。** 点击按钮授权 Cloudflare 账号后，会自动关联本仓库、构建并部署为一个 Worker（免费版即可），直接得到你自己的 `*.workers.dev` 地址。不需要任何环境变量或密钥，开箱即用。
+**一键部署，零配置。** 点击按钮授权 Cloudflare 账号后，会自动关联本仓库、构建并部署为一个 Worker，直接得到你自己的 `*.workers.dev` 地址。不需要任何环境变量或密钥，开箱即用。
 
 ### 特性
 
@@ -249,7 +248,6 @@ To add a standard contract (e.g. ERC721A), drop `erc721a.json` into `scripts/sta
 - **合约读调用**：内置 10 套 ABI（Imputations 归集合约、ERC20/721/1155/4626、ownable、multicall3、UniswapV2 三件套），结果自动解码、BigInt 自动转字符串。
 - **地址簿**：常用合约直接用名称调用（`usdc`、`weth`、`multicall3`），各链地址自动解析。
 - **CORS 开放**：浏览器前端可跨域直连。
-- **零成本运行**：Cloudflare Workers 免费版即可承载（10 万请求/天）。
 
 ### 快速开始
 
@@ -434,9 +432,9 @@ pnpm run check-abi   # CI 检查：abi.json 过期则退出码 1
 
 **ENS 静默解析坑** —— 合约读入口的 `target` 允许 ENS 域名：非 `0x` 串（手滑/符号/漏前缀地址）会被静默当 ENS 解析——白烧子请求、拿到空 data、下游解码抛 `BUFFER_OVERRUN`。直调 `handleContractCall`（脚本/测试）必须传 `0x` 地址——按名解析只属公网 HTTP 面（`rpcHandler.js` 内部对非 `0x` 硬拒）。
 
-### 免费额度与限制
+### 部署限制
 
-- Workers 免费版：10 万请求/天、每请求 10ms CPU / 50 个子请求——对收款查询/对账场景绰绰有余。
+- 部署前请核对所选方案的请求量、CPU 时间与子请求限制。
 - 公网服务会被扫描器盯上：已做方法白名单（只读），建议再在 Cloudflare 后台加 WAF 速率限制规则（如每 IP 100 req/min）。
 - 上游公共节点偶发限流属正常现象，failover 会自动切换。
 

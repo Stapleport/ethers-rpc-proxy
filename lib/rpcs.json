@@ -13,16 +13,31 @@
         "url": "https://ethereum-rpc.publicnode.com"
       },
       {
-        "url": "https://eth.llamarpc.com"
+        "url": "https://public.1rpc.io/eth"
       },
       {
-        "url": "https://1rpc.io/eth"
+        "url": "https://eth.drpc.org"
+      },
+      {
+        "url": "https://ethereum-public.nodies.app"
       },
       {
         "url": "https://eth-mainnet.public.blastapi.io"
       },
       {
-        "url": "https://eth-pokt.nodies.app"
+        "url": "https://xrpc.cl/eth"
+      },
+      {
+        "url": "https://0xrpc.io/eth"
+      },
+      {
+        "url": "https://eth.merkle.io"
+      },
+      {
+        "url": "https://eth.meowrpc.com"
+      },
+      {
+        "url": "https://rpc.fullsend.to"
       }
     ]
   },
@@ -40,16 +55,31 @@
         "url": "https://optimism-rpc.publicnode.com"
       },
       {
-        "url": "https://1rpc.io/op"
+        "url": "https://public.1rpc.io/op"
+      },
+      {
+        "url": "https://optimism.drpc.org"
+      },
+      {
+        "url": "https://optimism-public.nodies.app"
       },
       {
         "url": "https://optimism-mainnet.public.blastapi.io"
       },
       {
-        "url": "https://op-pokt.nodies.app"
+        "url": "https://xrpc.cl/optimism"
       },
       {
-        "url": "https://optimism.drpc.org"
+        "url": "https://op.api.pocket.network"
+      },
+      {
+        "url": "https://rpc.driftguard.live/op"
+      },
+      {
+        "url": "https://rpc.nodeflare.app/op/public"
+      },
+      {
+        "url": "https://rpc-optimism.blockmachine.io"
       }
     ]
   },
@@ -67,7 +97,7 @@
         "url": "https://cronos-evm-rpc.publicnode.com"
       },
       {
-        "url": "https://1rpc.io/cro"
+        "url": "https://public.1rpc.io/cro"
       },
       {
         "url": "https://cronos.drpc.org"
@@ -77,6 +107,21 @@
       },
       {
         "url": "https://evm.cronos.org"
+      },
+      {
+        "url": "https://evm.cronos.com"
+      },
+      {
+        "url": "https://rpc.vvs.finance"
+      },
+      {
+        "url": "https://cronos-rpc.blockreq.com/v1/rpc/public"
+      },
+      {
+        "url": "https://cronos.rpc.sentio.xyz"
+      },
+      {
+        "url": "https://lb.routeme.sh/rpc/evm/25"
       }
     ]
   },
@@ -101,6 +146,24 @@
       },
       {
         "url": "https://bsc-dataseed4.defibit.io"
+      },
+      {
+        "url": "https://bsc-dataseed.bnbchain.org"
+      },
+      {
+        "url": "https://bsc-dataseed1.ninicoin.io"
+      },
+      {
+        "url": "https://bsc-dataseed2.ninicoin.io"
+      },
+      {
+        "url": "https://bsc-dataseed3.ninicoin.io"
+      },
+      {
+        "url": "https://bsc-dataseed4.ninicoin.io"
+      },
+      {
+        "url": "https://bsc-dataseed1.bnbchain.org"
       }
     ]
   },
@@ -118,16 +181,31 @@
         "url": "https://gnosis-rpc.publicnode.com"
       },
       {
-        "url": "https://1rpc.io/gnosis"
+        "url": "https://public.1rpc.io/gnosis"
+      },
+      {
+        "url": "https://gnosis.drpc.org"
+      },
+      {
+        "url": "https://gnosis-public.nodies.app"
       },
       {
         "url": "https://gnosis-mainnet.public.blastapi.io"
       },
       {
-        "url": "https://gnosis-pokt.nodies.app"
+        "url": "https://rpc.ankr.com/gnosis"
       },
       {
-        "url": "https://rpc.ankr.com/gnosis"
+        "url": "https://gnosis.api.pocket.network"
+      },
+      {
+        "url": "https://endpoints.omniatech.io/v1/gnosis/mainnet/public"
+      },
+      {
+        "url": "https://gnosis.oat.farm"
+      },
+      {
+        "url": "https://rpc.gnosischain.com"
       }
     ]
   },
@@ -145,16 +223,73 @@
         "url": "https://polygon-bor-rpc.publicnode.com"
       },
       {
-        "url": "https://1rpc.io/matic"
+        "url": "https://public.1rpc.io/matic"
+      },
+      {
+        "url": "https://polygon.drpc.org"
+      },
+      {
+        "url": "https://polygon-public.nodies.app"
       },
       {
         "url": "https://polygon-mainnet.public.blastapi.io"
       },
       {
-        "url": "https://polygon-pokt.nodies.app"
+        "url": "https://rpc.ankr.com/polygon"
       },
       {
-        "url": "https://rpc.ankr.com/polygon"
+        "url": "https://xrpc.cl/polygon"
+      },
+      {
+        "url": "https://public.blazingnode.com"
+      },
+      {
+        "url": "https://poly.api.pocket.network"
+      },
+      {
+        "url": "https://rpc.driftguard.live/pol"
+      }
+    ]
+  },
+  {
+    "chainId": 146,
+    "name": "Sonic Mainnet",
+    "shortName": "sonic",
+    "nativeCurrency": {
+      "name": "Sonic",
+      "symbol": "S",
+      "decimals": 18
+    },
+    "rpc": [
+      {
+        "url": "https://sonic-rpc.publicnode.com"
+      },
+      {
+        "url": "https://sonic.drpc.org"
+      },
+      {
+        "url": "https://rpc.ankr.com/sonic_mainnet"
+      },
+      {
+        "url": "https://rpc.soniclabs.com"
+      },
+      {
+        "url": "https://sonic.api.pocket.network"
+      },
+      {
+        "url": "https://sonic-json-rpc.stakely.io"
+      },
+      {
+        "url": "https://rpc.driftguard.live/sonic"
+      },
+      {
+        "url": "https://rpc.nodeflare.app/sonic/public"
+      },
+      {
+        "url": "https://sonic-rpc.blockreq.com/v1/rpc/public"
+      },
+      {
+        "url": "https://lb.routeme.sh/rpc/evm/146"
       }
     ]
   },
@@ -169,16 +304,34 @@
     },
     "rpc": [
       {
-        "url": "https://opbnb-rpc.publicnode.com"
-      },
-      {
         "url": "https://opbnb-mainnet-rpc.bnbchain.org"
       },
       {
-        "url": "https://1rpc.io/opbnb"
+        "url": "https://opbnb-rpc.publicnode.com"
+      },
+      {
+        "url": "https://public.1rpc.io/opbnb"
       },
       {
         "url": "https://opbnb.drpc.org"
+      },
+      {
+        "url": "https://opbnb.api.pocket.network"
+      },
+      {
+        "url": "https://opbnb-rpc.blockreq.com/v1/rpc/public"
+      },
+      {
+        "url": "https://opbnb-mainnet.nodereal.io/v1/64a9df0874fb4a93b9d0a3849de012d3"
+      },
+      {
+        "url": "https://opbnb-mainnet.nodereal.io/v1/e9a36765eb8a40b9bd12e680a1fd2bc5"
+      },
+      {
+        "url": "https://lb.routeme.sh/rpc/evm/204"
+      },
+      {
+        "url": "https://rpc.swiftnodes.io/rpc/opbnb"
       }
     ]
   },
@@ -196,16 +349,64 @@
         "url": "https://fantom-rpc.publicnode.com"
       },
       {
-        "url": "https://1rpc.io/ftm"
+        "url": "https://public.1rpc.io/ftm"
+      },
+      {
+        "url": "https://fantom.drpc.org"
+      },
+      {
+        "url": "https://fantom-public.nodies.app"
       },
       {
         "url": "https://fantom-mainnet.public.blastapi.io"
       },
       {
-        "url": "https://fantom-pokt.nodies.app"
+        "url": "https://fantom.api.pocket.network"
       },
       {
-        "url": "https://fantom.drpc.org"
+        "url": "https://rpc.ftm.tools"
+      },
+      {
+        "url": "https://rpc.fantom.network"
+      },
+      {
+        "url": "https://rpc2.fantom.network"
+      },
+      {
+        "url": "https://rpc3.fantom.network"
+      }
+    ]
+  },
+  {
+    "chainId": 321,
+    "name": "KCC Mainnet",
+    "shortName": "kcs",
+    "nativeCurrency": {
+      "name": "KuCoin Token",
+      "symbol": "KCS",
+      "decimals": 18
+    },
+    "rpc": [
+      {
+        "url": "https://rpc-mainnet.kcc.network"
+      },
+      {
+        "url": "https://kcc-rpc.com"
+      },
+      {
+        "url": "https://kcc.mytokenpocket.vip"
+      },
+      {
+        "url": "https://public-rpc.blockpi.io/http/kcc"
+      },
+      {
+        "url": "https://lb.routeme.sh/rpc/evm/321"
+      },
+      {
+        "url": "https://321.rpc.thirdweb.com"
+      },
+      {
+        "url": "https://kcs-mainnet.gateway.tatum.io"
       }
     ]
   },
@@ -220,16 +421,34 @@
     },
     "rpc": [
       {
-        "url": "https://1rpc.io/zksync2-era"
-      },
-      {
-        "url": "https://rpc.ankr.com/zksync_era"
+        "url": "https://public.1rpc.io/zksync2-era"
       },
       {
         "url": "https://zksync.drpc.org"
       },
       {
+        "url": "https://rpc.ankr.com/zksync_era"
+      },
+      {
+        "url": "https://rpc.driftguard.live/zksync"
+      },
+      {
+        "url": "https://zksync-era.api.pocket.network"
+      },
+      {
+        "url": "https://endpoints.omniatech.io/v1/zksync-era/mainnet/public"
+      },
+      {
         "url": "https://mainnet.era.zksync.io"
+      },
+      {
+        "url": "https://li-fi-redirect.intustechno.workers.dev/rpc"
+      },
+      {
+        "url": "https://lb.routeme.sh/rpc/evm/324"
+      },
+      {
+        "url": "https://zksync-era.rpc.sentio.xyz"
       }
     ]
   },
@@ -247,16 +466,31 @@
         "url": "https://base-rpc.publicnode.com"
       },
       {
-        "url": "https://base.llamarpc.com"
+        "url": "https://public.1rpc.io/base"
       },
       {
-        "url": "https://1rpc.io/base"
+        "url": "https://base.drpc.org"
+      },
+      {
+        "url": "https://base-public.nodies.app"
       },
       {
         "url": "https://base-mainnet.public.blastapi.io"
       },
       {
-        "url": "https://base-pokt.nodies.app"
+        "url": "https://mainnet.base.org"
+      },
+      {
+        "url": "https://developer-access-mainnet.base.org"
+      },
+      {
+        "url": "https://xrpc.cl/base"
+      },
+      {
+        "url": "https://base.meowrpc.com"
+      },
+      {
+        "url": "https://base.api.pocket.network"
       }
     ]
   },
@@ -274,16 +508,31 @@
         "url": "https://arbitrum-one-rpc.publicnode.com"
       },
       {
-        "url": "https://1rpc.io/arb"
+        "url": "https://public.1rpc.io/arb"
+      },
+      {
+        "url": "https://arbitrum.drpc.org"
+      },
+      {
+        "url": "https://arbitrum-one-public.nodies.app"
       },
       {
         "url": "https://arbitrum-one.public.blastapi.io"
       },
       {
-        "url": "https://arb-pokt.nodies.app"
+        "url": "https://arb1.arbitrum.io/rpc"
       },
       {
-        "url": "https://arbitrum.drpc.org"
+        "url": "https://xrpc.cl/arbitrum"
+      },
+      {
+        "url": "https://arbitrum.meowrpc.com"
+      },
+      {
+        "url": "https://rpc.driftguard.live/arb"
+      },
+      {
+        "url": "https://arb-one.api.pocket.network"
       }
     ]
   },
@@ -301,16 +550,31 @@
         "url": "https://avalanche-c-chain-rpc.publicnode.com"
       },
       {
-        "url": "https://1rpc.io/avax/c"
+        "url": "https://public.1rpc.io/avax/c"
+      },
+      {
+        "url": "https://avalanche.drpc.org"
+      },
+      {
+        "url": "https://avalanche-public.nodies.app/ext/bc/C/rpc"
       },
       {
         "url": "https://ava-mainnet.public.blastapi.io/ext/bc/C/rpc"
       },
       {
-        "url": "https://avax-pokt.nodies.app/ext/bc/C/rpc"
+        "url": "https://xrpc.cl/avalanche"
       },
       {
-        "url": "https://avalanche.drpc.org"
+        "url": "https://avalanche.public-rpc.com"
+      },
+      {
+        "url": "https://api.avax.network/ext/bc/C/rpc"
+      },
+      {
+        "url": "https://avalancheapi.terminet.io/ext/bc/C/rpc"
+      },
+      {
+        "url": "https://avalanche-rpc.blockreq.com/v1/rpc/public"
       }
     ]
   },
@@ -328,16 +592,31 @@
         "url": "https://mantle-rpc.publicnode.com"
       },
       {
-        "url": "https://1rpc.io/mantle"
-      },
-      {
-        "url": "https://mantle-mainnet.public.blastapi.io"
+        "url": "https://public.1rpc.io/mantle"
       },
       {
         "url": "https://mantle.drpc.org"
       },
       {
+        "url": "https://mantle-public.nodies.app"
+      },
+      {
+        "url": "https://mantle-mainnet.public.blastapi.io"
+      },
+      {
+        "url": "https://mantle.api.pocket.network"
+      },
+      {
+        "url": "https://rpc-mantle.blockmachine.io"
+      },
+      {
+        "url": "https://rpc.driftguard.live/mantle"
+      },
+      {
         "url": "https://rpc.mantle.xyz"
+      },
+      {
+        "url": "https://lb.routeme.sh/rpc/evm/5000"
       }
     ]
   },
@@ -355,13 +634,31 @@
         "url": "https://linea-rpc.publicnode.com"
       },
       {
-        "url": "https://1rpc.io/linea"
+        "url": "https://public.1rpc.io/linea"
       },
       {
         "url": "https://linea.drpc.org"
       },
       {
+        "url": "https://linea.decubate.com"
+      },
+      {
+        "url": "https://linea.api.pocket.network"
+      },
+      {
+        "url": "https://rpc.driftguard.live/linea"
+      },
+      {
         "url": "https://rpc.linea.build"
+      },
+      {
+        "url": "https://linea-rpc.blockreq.com/v1/rpc/public"
+      },
+      {
+        "url": "https://api.blockvectra.com/v1/linea_mainnet/public"
+      },
+      {
+        "url": "https://linea.rpc.sentio.xyz"
       }
     ]
   },
@@ -379,7 +676,13 @@
         "url": "https://scroll-rpc.publicnode.com"
       },
       {
-        "url": "https://1rpc.io/scroll"
+        "url": "https://public.1rpc.io/scroll"
+      },
+      {
+        "url": "https://scroll.drpc.org"
+      },
+      {
+        "url": "https://scroll-public.nodies.app"
       },
       {
         "url": "https://scroll-mainnet.public.blastapi.io"
@@ -388,7 +691,16 @@
         "url": "https://rpc.ankr.com/scroll"
       },
       {
-        "url": "https://scroll.drpc.org"
+        "url": "https://scroll.api.pocket.network"
+      },
+      {
+        "url": "https://rpc-scroll.blockmachine.io"
+      },
+      {
+        "url": "https://rpc.driftguard.live/scroll"
+      },
+      {
+        "url": "https://endpoints.omniatech.io/v1/scroll/mainnet/public"
       }
     ]
   },
@@ -403,9 +715,6 @@
     },
     "rpc": [
       {
-        "url": "https://bsc-testnet.publicnode.com"
-      },
-      {
         "url": "https://data-seed-prebsc-1-s1.bnbchain.org:8545"
       },
       {
@@ -419,6 +728,21 @@
       },
       {
         "url": "https://data-seed-prebsc-1-s3.bnbchain.org:8545"
+      },
+      {
+        "url": "https://data-seed-prebsc-2-s3.bnbchain.org:8545"
+      },
+      {
+        "url": "https://bsc-testnet-rpc.publicnode.com"
+      },
+      {
+        "url": "https://bsc-testnet.drpc.org"
+      },
+      {
+        "url": "https://bsc-testnet.public.blastapi.io"
+      },
+      {
+        "url": "https://endpoints.omniatech.io/v1/bsc/testnet/public"
       }
     ]
   },
@@ -442,7 +766,25 @@
         "url": "https://polygon-amoy.drpc.org"
       },
       {
-        "url": "https://api.zan.top/polygon-amoy"
+        "url": "https://polygon-amoy-public.nodies.app"
+      },
+      {
+        "url": "https://rpc.satelink.network/rpc/amoy"
+      },
+      {
+        "url": "https://polygon-amoy.rpc.thyme.sh/public"
+      },
+      {
+        "url": "https://poly-amoy-testnet.api.pocket.network"
+      },
+      {
+        "url": "https://rpc-amoy.polygon.technology"
+      },
+      {
+        "url": "https://polygon-amoy-rpc.blockreq.com/v1/rpc/public"
+      },
+      {
+        "url": "https://polygon-amoy.therpc.io"
       }
     ]
   },
@@ -463,10 +805,28 @@
         "url": "https://base-sepolia.drpc.org"
       },
       {
+        "url": "https://base-sepolia-public.nodies.app"
+      },
+      {
         "url": "https://sepolia.base.org"
       },
       {
-        "url": "https://rpc.notadegen.com/base/sepolia"
+        "url": "https://base-testnet.api.pocket.network"
+      },
+      {
+        "url": "https://base-sepolia-rpc.blockreq.com/v1/rpc/public"
+      },
+      {
+        "url": "https://lb.routeme.sh/rpc/evm/84532"
+      },
+      {
+        "url": "https://base-sepolia.rpc.sentio.xyz"
+      },
+      {
+        "url": "https://base-sepolia.api.onfinality.io/public"
+      },
+      {
+        "url": "https://base-sepolia.gateway.tenderly.co"
       }
     ]
   },
@@ -490,7 +850,25 @@
         "url": "https://sepolia-rollup.arbitrum.io/rpc"
       },
       {
+        "url": "https://arbitrum-sepolia-testnet.api.pocket.network"
+      },
+      {
+        "url": "https://endpoints.omniatech.io/v1/arbitrum/sepolia/public"
+      },
+      {
+        "url": "https://arbitrum-sepolia-rpc.blockreq.com/v1/rpc/public"
+      },
+      {
         "url": "https://api.zan.top/arb-sepolia"
+      },
+      {
+        "url": "https://lb.routeme.sh/rpc/evm/421614"
+      },
+      {
+        "url": "https://arbitrum-sepolia.api.onfinality.io/public"
+      },
+      {
+        "url": "https://arbitrum-sepolia.gateway.tenderly.co"
       }
     ]
   },
@@ -508,16 +886,31 @@
         "url": "https://ethereum-sepolia-rpc.publicnode.com"
       },
       {
-        "url": "https://1rpc.io/sepolia"
-      },
-      {
-        "url": "https://eth-sepolia.public.blastapi.io"
+        "url": "https://public.1rpc.io/sepolia"
       },
       {
         "url": "https://sepolia.drpc.org"
       },
       {
+        "url": "https://ethereum-sepolia-public.nodies.app"
+      },
+      {
+        "url": "https://eth-sepolia.public.blastapi.io"
+      },
+      {
         "url": "https://0xrpc.io/sep"
+      },
+      {
+        "url": "https://xrpc.cl/sepolia"
+      },
+      {
+        "url": "https://ethereum-sepolia.rpc.thyme.sh/public"
+      },
+      {
+        "url": "https://eth-sepolia-testnet.api.pocket.network"
+      },
+      {
+        "url": "https://rpc.sepolia.org"
       }
     ]
   },
@@ -535,10 +928,28 @@
         "url": "https://optimism-sepolia.drpc.org"
       },
       {
+        "url": "https://optimism-sepolia-public.nodies.app"
+      },
+      {
+        "url": "https://op-sepolia-testnet.api.pocket.network"
+      },
+      {
+        "url": "https://endpoints.omniatech.io/v1/op/sepolia/public"
+      },
+      {
         "url": "https://sepolia.optimism.io"
       },
       {
+        "url": "https://optimism-sepolia-rpc.blockreq.com/v1/rpc/public"
+      },
+      {
         "url": "https://api.zan.top/opt-sepolia"
+      },
+      {
+        "url": "https://lb.routeme.sh/rpc/evm/11155420"
+      },
+      {
+        "url": "https://optimism-sepolia.api.onfinality.io/public"
       },
       {
         "url": "https://optimism-sepolia.gateway.tenderly.co"

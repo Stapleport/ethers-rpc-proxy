@@ -156,20 +156,20 @@
   <div class="lang-switch"><button id="lang-en" class="on">EN</button><button id="lang-zh">中文</button><a class="gh" href="https://github.com/Stapleport/ethers-rpc-proxy" target="_blank" rel="noopener" title="GitHub"><svg viewBox="0 0 16 16" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a></div>
   <h1 data-i18n="h1">Read-Only Multi-Chain RPC Relay</h1>
   <p class="tagline" data-i18n="tagline">Unified RPC access + ABI-decoded contract reads + a built-in address book of common contracts. Never broadcasts transactions, never touches private keys — signing and broadcasting always happen in the client-side wallet.</p>
-  <div class="badges"><span data-i18n="b1">21 whitelisted chains</span><span data-i18n="b2">10 contract ABIs</span><span data-i18n="b3">Multi-node auto failover</span><span data-i18n="b4">CORS wide open</span><span data-i18n="b5">Runs on free tier</span></div>
+  <div class="badges"><span data-i18n="b1">Multi-chain EVM support</span><span data-i18n="b2">10 contract ABIs</span><span data-i18n="b3">Multi-node auto failover</span><span data-i18n="b4">Cross-origin requests</span><span data-i18n="b5">Cloudflare Workers compatible</span></div>
 </header>
 
 <details class="glossary">
-  <summary data-i18n="gl-summary">🧭 New to blockchain terms? Open for a 30-second beginner explainer</summary>
+  <summary data-i18n="gl-summary">Blockchain query glossary</summary>
   <dl>
     <dt data-i18n="gl-dt1">Chain ID / name</dt>
-    <dd data-i18n="gl-dd1">≈ <b>a LAN (local network)</b> — Ethereum, BSC, Polygon are independent LANs; address formats look alike but the networks don't interconnect. Pick which network to enter before calling.</dd>
+    <dd data-i18n="gl-dd1">The chain ID identifies the network. Select the intended network before querying a balance. The same address can hold different balances on different networks.</dd>
     <dt data-i18n="gl-dt2">Contract address / name</dt>
-    <dd data-i18n="gl-dd2">≈ <b>an IP address</b> — every contract on every chain has a unique 0x address. Address-book names (like <b>usdc</b>) are memorable "domain names" this service resolves to the right address per chain.</dd>
+    <dd data-i18n="gl-dd2">A contract address identifies a smart contract on the selected network. For contracts in the address book, you can also use a name such as usdc.</dd>
     <dt data-i18n="gl-dt3">Method</dt>
-    <dd data-i18n="gl-dd3">≈ <b>an API endpoint</b> — contracts expose functions, split into reads (balance, config) and writes (transfer, approve). <span class="x">This project is a focused specialization: reads only, making "web2 frontend reads blockchain directly" fast, easy and cheap.</span></dd>
+    <dd data-i18n="gl-dd3">A method is a contract function. You can read balances and settings here. Transfers and approvals are not supported.</dd>
     <dt data-i18n="gl-dt4">Why read-only?</dt>
-    <dd data-i18n="gl-dd4">Writes require a private-key signature, and that must happen in your own browser wallet (e.g. MetaMask). This service is a read-only gateway: fast, free, and structurally incapable of touching your assets.</dd>
+    <dd data-i18n="gl-dd4">Queries do not require a private key. This service does not sign or broadcast transactions.</dd>
   </dl>
 </details>
 
@@ -328,7 +328,7 @@ fetch('/api/contract/call', {
     <tr><td>404</td><td data-i18n="s404">Chain / ABI / function / address-book name not found</td></tr>
     <tr><td>502</td><td data-i18n="s502">All nodes for the chain failed (failover exhausted)</td></tr>
   </table>
-  <footer data-i18n="footer">Read-only public service · See the repo README · Running on Cloudflare Workers free tier</footer>
+  <footer data-i18n="footer">Read-only RPC service · See the repository README for integration details</footer>
 </section>
 </main>
 </div>
@@ -346,31 +346,31 @@ const I18N = {
   'nav-pg': { zh: '快速调用' },
   'nav-pg-d': { zh: '选链 → 选合约 → 选方法 → 读取，例如查代币余额' },
   'g-contract': { zh: '合约读调用 · 核心' },
-  'nav-call-d': { zh: '链接可分享，手测首选（优先）' },
+  'nav-call-d': { zh: '生成可分享的查询链接' },
   'nav-cc-d': { zh: '程序化调用首选，支持 0x 地址' },
   'g-rpc': { zh: '通用 RPC · 兜底' },
   'nav-rpc-d': { zh: '原始 eth_ 方法（余额/区块/日志）' },
   'g-meta': { zh: '辅助元数据' },
   'nav-fn-d': { zh: '函数清单，动态表单用' },
   'nav-addr-d': { zh: '常用合约地址簿' },
-  'nav-chains-d': { zh: '链白名单，启动时拉一次' },
+  'nav-chains-d': { zh: '查询支持的网络' },
   'nav-contracts-d': { zh: '内置 ABI 列表' },
   'nav-health-d': { zh: '健康检查，监控用' },
   'g-ref': { zh: '参考' },
   'nav-status': { zh: '状态码约定' },
   'h1': { zh: '多链只读 RPC 中转' },
   'tagline': { zh: '统一 RPC 接口 + 按 ABI 解码的合约读调用 + 常用合约地址簿。不广播交易、不接触私钥，签名与广播一律由客户端钱包完成。' },
-  'b1': { zh: '21 条链白名单' }, 'b2': { zh: '10 套合约 ABI' },
-  'b3': { zh: '多节点自动 failover' }, 'b4': { zh: 'CORS 全开' }, 'b5': { zh: '免费额度运行' },
-  'gl-summary': { zh: '🧭 不熟悉区块链术语？点开看 30 秒小白版解释' },
+  'b1': { zh: '支持多条 EVM 链' }, 'b2': { zh: '10 套合约 ABI' },
+  'b3': { zh: '多节点自动切换' }, 'b4': { zh: '支持跨域请求' }, 'b5': { zh: '兼容 Cloudflare Workers' },
+  'gl-summary': { zh: '区块链查询术语说明' },
   'gl-dt1': { zh: '链 ID / 链名' },
-  'gl-dd1': { zh: '约等于<b>某个局域网</b>——以太坊、BSC、Polygon 就是一个个彼此独立的局域网，地址格式相同但互不相通，调用前先选好进哪个网。' },
+  'gl-dd1': { zh: '链 ID 用于标识网络。查询前请选择目标网络，同一个地址在不同网络上的余额可能不同。' },
   'gl-dt2': { zh: '合约地址 / 名称' },
-  'gl-dd2': { zh: '约等于 <b>IP 地址</b>——每条链上的每个合约都有一个 0x 开头的唯一地址；地址簿名称（如 usdc）是这个服务帮你记的"好记域名"，会按所选链自动换成对应地址。' },
+  'gl-dd2': { zh: '合约地址用于定位所选网络上的智能合约。对于地址簿已收录的合约，可使用 usdc 等名称查询。' },
   'gl-dt3': { zh: '方法' },
-  'gl-dd3': { zh: '约等于<b>接口（API endpoint）</b>——合约对外暴露的一组函数，分读（查余额、查配置）和写（转账、授权）。<span class="x">本项目是集中的特化：只做读，把 web2 前端直接读区块链这件事优化到好用好省。</span>' },
+  'gl-dd3': { zh: '方法是合约提供的函数。本服务支持查询余额和配置等只读操作，不支持转账或授权。' },
   'gl-dt4': { zh: '为什么只读？' },
-  'gl-dd4': { zh: '写操作需要私钥签名，那必须发生在你自己的浏览器钱包里（如 MetaMask）。本服务像一层只读缓存网关：快、免费、且不可能动你的资产。' },
+  'gl-dd4': { zh: '查询无需提供私钥。本服务不签名或广播交易。' },
   'pg-h2': { zh: '快速调用<span class="sub">输入链（ID 或名称）→ 合约（名称或 0x 地址）→ 方法 → 读取，生成可分享的 GET 链接</span>' },
   'presets-label': { zh: '常用示例：' },
   'preset1': { zh: '查 USDC 余额' },
@@ -397,9 +397,9 @@ const I18N = {
   'h2-meta': { zh: '辅助元数据<span class="sub">均为 GET，可直接浏览器打开</span>' },
   'p-functions': { zh: '某个 ABI 的函数清单（入参/出参/状态可变性），前端可据此动态生成调用表单——本页快速调用就是用它驱动的。集成方最常用：先拉清单，再让用户选方法。' },
   'p-addresses': { zh: '地址簿：常用合约"名称 → 各链地址"。不传 chainId 返回全部链的映射。前端记住名称即可，换链不用换地址。' },
-  'p-chains': { zh: '支持的链白名单：chainId、名称、币种、RPC 节点列表。应用启动时拉一次做链选择器。' },
-  'p-contracts': { zh: '内置的合约 ABI 列表（token、erc721、erc1155、erc4626、multicall3、uniswapV2 全家桶等）。' },
-  'p-health': { zh: '健康检查，返回状态与版本号。监控探活用，平时用不到。' },
+  'p-chains': { zh: '支持的链白名单：chainId、名称、币种、RPC 节点列表。可用于构建网络选择器。' },
+  'p-contracts': { zh: '内置的合约 ABI 列表（token、erc721、erc1155、erc4626、multicall3、Uniswap V2 系列合约等）。' },
+  'p-health': { zh: '健康检查，返回状态与版本号。可用于服务可用性监控。' },
   'try': { zh: '▶ 在线试用' },
   'h2-status': { zh: '状态码约定' },
   'th-code': { zh: '状态码' }, 'th-meaning': { zh: '含义' },
@@ -408,7 +408,7 @@ const I18N = {
   's403': { zh: '写操作、签名/广播方法、不在只读白名单的方法' },
   's404': { zh: '链 / ABI / 函数 / 地址簿名称不存在' },
   's502': { zh: '该链所有节点均失败（failover 耗尽）' },
-  'footer': { zh: '只读公共服务 · 详见仓库 README · Cloudflare Workers 免费额度运行' },
+  'footer': { zh: '只读 RPC 服务 · 接入说明见项目 README' },
 };
 
 // 动态字符串（JS 生成的提示文案）

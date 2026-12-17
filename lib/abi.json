@@ -940,11 +940,6 @@
             },
             {
               "internalType": "uint256",
-              "name": "helperAmount",
-              "type": "uint256"
-            },
-            {
-              "internalType": "uint256",
               "name": "minOut",
               "type": "uint256"
             },
